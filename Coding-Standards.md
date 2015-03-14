@@ -96,7 +96,7 @@ Each file should be commented as you go!
 
 #####File Header:
 ```
-//*****************************************
+//*************************************************************
 //	Filename: filename.js
 //
 //	Authors: 
@@ -105,12 +105,12 @@ Each file should be commented as you go!
 //		Author 3 <email>
 //
 //	License snipit 
-//*****************************************
+//*************************************************************
 ```
 
 #####Function Header:
 ```
-//*****************************************
+//*************************************************************
 //	Function:
 //		functionName
 //
@@ -123,7 +123,7 @@ Each file should be commented as you go!
 //
 //	Description:
 //		A description of the function 
-//*****************************************
+//*************************************************************
 ```
 #####Prototype Objects:
 
